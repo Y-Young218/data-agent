@@ -79,4 +79,4 @@ Thumbs.db
 secrets.json
 config.json
 
-conf/
+conf/app_config.yaml
