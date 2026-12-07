@@ -42,5 +42,5 @@ es:
 
 llm:
   model_name: deepseek-flash
-  api_key: sk-ad7081ddb4a2446282d7fcc713a3c22b
+  api_key: sk-f7b243b6ae794cdeb8817e82ceb52941
   base_url: https://api.deepseek.com

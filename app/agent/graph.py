@@ -91,7 +91,7 @@ if __name__ == '__main__':
             # print(result)
 
             # # 调用图流式输出
-            async for chunk in graph.astream(input=DataAgentState(query="统计华北地区销售总额"), context=context, stream_mode="custom"):
+            async for chunk in graph.astream(input=DataAgentState(query="统计优衣库品牌商品的平均单价"), context=context, stream_mode="custom"):
                 print(chunk)
         # 关闭客户端
         await qdrant_client_manager.close()
