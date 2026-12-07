@@ -78,5 +78,3 @@ Thumbs.db
 .env.*.local
 secrets.json
 config.json
-
-conf/app_config.yaml
